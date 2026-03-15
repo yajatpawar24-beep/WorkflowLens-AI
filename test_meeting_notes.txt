@@ -1,0 +1,45 @@
+QUARTERLY PLANNING MEETING
+Date: March 14, 2026
+Attendees: Sarah Johnson (Marketing), Mike Chen (Engineering), Lisa Park (Product), John Davis (Finance)
+
+AGENDA: Q1 2026 Product Launch Planning
+
+DISCUSSION POINTS:
+
+1. MARKETING CAMPAIGN
+   - Sarah will finalize the marketing budget by March 20th
+   - Need approval from finance team before proceeding
+   - Campaign launch targeted for April 1st
+   - Social media strategy needs review
+
+2. PRODUCT DEVELOPMENT
+   - Mike needs to complete API integration by March 25th
+   - Beta testing should start by March 28th
+   - Lisa will coordinate with QA team for testing plan
+   - Current blocker: Waiting on vendor contract approval
+
+3. BUDGET REVIEW
+   - John to review Q1 spending by next Friday
+   - Budget approval is critical for marketing campaign
+   - Need to allocate resources for additional developers
+
+4. CLIENT DEMOS
+   - Schedule client demonstrations for early April
+   - John will reach out to top 3 prospects this week
+   - Demo materials must be ready by March 30th
+
+5. RISKS & CONCERNS
+   - Vendor contract delay could push timeline by 2 weeks
+   - Resource constraints in engineering team
+   - Marketing budget approval is time-sensitive
+
+ACTION ITEMS SUMMARY:
+- Sarah: Finalize marketing budget (Due: March 20)
+- Mike: Complete API integration (Due: March 25)
+- Mike: Start beta testing (Due: March 28)
+- Lisa: Create QA testing plan (Due: March 23)
+- John: Review Q1 spending (Due: March 21)
+- John: Contact top prospects (Due: March 18)
+- Team: Prepare demo materials (Due: March 30)
+
+NEXT MEETING: March 28, 2026
