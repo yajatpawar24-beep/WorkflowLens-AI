@@ -340,3 +340,5 @@ For questions or support, please open an issue on GitHub.
 ---
 
 **Built with Amazon Nova** 🚀 | Powered by AWS Bedrock
+
+**#AmazonNova**
